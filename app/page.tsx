@@ -18,17 +18,17 @@ export default function home() {
         <div className="flex-grow px-16 text-white">
           
           <div className="space-y-6">
-            <h3 className="text-xl font-light tracking-widest  text-gray-400">
+            <h3 className="text-[48px] font-light tracking-widest  ">
               Lets Work <span className="text-orange-500 font-medium ">Together !</span>
             </h3>
             
-            <h1 className="text-[64px] font-extrabold leading-[1.05] tracking-tight">
+            <h1 className="text-[48px] font-bold">
               Hi From <span className="text-orange-500">Sorawit</span> ,<br />
               Interactive Designer &<br />
               Fullstack Web Developer
             </h1>
 
-            <p className="text-gray-400 text-xl leading-relaxed max-w-xl pt-4">
+            <p className="text-gray-400 text-xl leading-relaxed  pt-4 text-[24px]">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto maxime 
               tempora at neque a adipisci nulla voluptatem? Mollitia, officiis, architecto 
               earum voluptates obcaecati.

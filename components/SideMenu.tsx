@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation"; // นำเข้าตัวจัดการ Pathname
+import { usePathname } from "next/navigation"; 
 import { useEffect, useState } from "react";
 
 import Home from "../assets/images/cil_home.png";
@@ -13,7 +13,7 @@ import Skills from "../assets/images/Vector.png";
 import ContactMe from "../assets/images/Vector_contact.png";
 
 export default function SideMenu() {
-  const pathname = usePathname(); // ดึงค่า Path ปัจจุบัน เช่น "/" หรือ "/aboutme"
+  const pathname = usePathname();
   const [activeNav, setActiveNav] = useState("/");
 
   // อัปเดต activeNav ทุกครั้งที่ URL (pathname) เปลี่ยนแปลง
@@ -23,7 +23,7 @@ export default function SideMenu() {
 
   const menuItems = [
     { src: Home, alt: "home", href: "/" },
-    { src: AboutMe, alt: "about", href: "/aboutme" }, // ใส่ / ข้างหน้าเพื่อให้เป็น Path ที่ถูกต้อง
+    { src: AboutMe, alt: "about", href: "/aboutme" }, 
     { src: Edu_Exp, alt: "education", href: "/eduexp" },
     { src: Spec, alt: "spec", href: "/spec" },
     { src: Projects, alt: "projects", href: "/projects" },

@@ -3,61 +3,55 @@ import SlideMenu from "../../components/SideMenu";
 
 export default function contactme() {
   return (
-    // พื้นหลังหลัก (ไม่มีกล่องดำซ้อนแล้ว)
+   
     <main className="min-h-screen bg-[#1a1a1a] flex items-center justify-center p-10 font-['Libre_Franklin']">
       
-      {/* Wrapper คุมระยะห่างทั้งหมด */}
+    
       <div className="w-full max-w-[1400px] flex items-center justify-between gap-4">
         
-        {/* 1. ส่วน Card (ซ้ายสุด) - ตัวนี้มีกรอบในตัวอยู่แล้วจาก component */}
+ 
         <div className="flex-shrink-0">
           <Mycard />
         </div>
 
-        {/* 2. ส่วนเนื้อหาตรงกลาง (Center Content) */}
         <div className="flex-grow px-16 text-white">
           
           <div className="space-y-6">
-            <h3 className="text-xl font-light tracking-widest  text-gray-400">
-              Lets Work <span className="text-orange-500 font-medium ">Together !</span>
+            <h3 className="text-[48px] font-bold ">
+              Contact <span className="text-orange-500 font-medium ">Me</span>
             </h3>
             
-            <h1 className="text-[64px] font-extrabold leading-[1.05] tracking-tight">
-              Hi From <span className="text-orange-500">Sorawit</span> ,<br />
-              Interactive Designer &<br />
-              Fullstack Web Developer
+            <h1 className="text-[24px] ">
+              Let get in touch!<br />
             </h1>
-
-            <p className="text-gray-400 text-xl leading-relaxed max-w-xl pt-4">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto maxime 
-              tempora at neque a adipisci nulla voluptatem? Mollitia, officiis, architecto 
-              earum voluptates obcaecati.
-            </p>
-          </div>
-
-          {/* Stats Section */}
-          <div className="flex gap-24 mt-16">
-            <div className="flex flex-col gap-3">
-              <h2 className="text-7xl text-orange-500 font-light tracking-tighter">3 +</h2>
-              <p className="text-gray-500 uppercase text-xs tracking-[0.3em] leading-tight font-semibold">
-                Years of<br/>Experience
-              </p>
+          </div >
+          <div>
+            <div className="flex gap-15"><input type="text" placeholder="Email" className="w-full max-w-md p-4 border-b border-gray-600 focus-within:border-orange-500 transition-colors focus:ring-orange-500 text-orange-500" />
+            <input type="text" placeholder="Phone" className="w-full max-w-md p-4 border-b border-gray-600 focus-within:border-orange-500 transition-colors text-orange-500" />
             </div>
-            <div className="flex flex-col gap-3">
-              <h2 className="text-7xl text-orange-500 font-light tracking-tighter">10 +</h2>
-              <p className="text-gray-500 uppercase text-xs tracking-[0.3em] leading-tight font-semibold">
-                Projects<br/>Completed
-              </p>
+             <div className="flex gap-15"><input type="text" placeholder="Name" className="w-full max-w-md p-4 border-b border-gray-600 focus-within:border-orange-500 transition-colors text-orange-500" />
+            <input type="text" placeholder="Adress" className="w-full max-w-md p-4 border-b border-gray-600 focus-within:border-orange-500 transition-colors text-orange-500" />
             </div>
+            <div>
+             <div className="flex flex-col w-full pt-4">
+              <textarea rows={4} className="bg-transparent py-3 pt-4 border-b border-gray-600 focus:outline-none focus:border-orange-500 transition-colors resize-none text-orange-500" placeholder="Content"></textarea>
+            </div>  
+            <div className="flex items-center mt-4 p-4">
+              <input type="checkbox" id="subscribe" className="mr-2 border rounded-2xl" />
+              <label htmlFor="subscribe" className="text-gray-400">I would like to receive newsletter.</label>
+            </div>
+            <button className="mt-4 px-6 py-3 bg-orange-500 text-white rounded-lg hover:bg-orange-600 transition duration-300 w-[500px]">Submit</button>
           </div>
+          </div>
+          
         </div>
 
-        {/* 3. ส่วนเมนูด้านขวาสุด (SideMenu) */}
+
         <div className="flex-shrink-0">
           <SlideMenu />
         </div>
+        </div>
+        </main>
         
-      </div>
-    </main>
   );
 }

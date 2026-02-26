@@ -1,5 +1,7 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link"; 
+
 import ImageCuteGuy from "../assets/images/3DCuteGuy.jpeg";
 import FacebookIcon from "../assets/images/Social_Icons_facebook.png";
 import XIcon from "../assets/images/Social_Icons_x.png";
@@ -18,7 +20,7 @@ export default function MyCard() {
         </h1>
       </div>
 
-      {/* ส่วนกลาง: รูปโปรไฟล์ (ขนาด 325x324 ตามที่คุณระบุ) */}
+      {/* ส่วนกลาง: รูปโปรไฟล์ */}
       <div className="relative w-[325px] h-[324px] overflow-hidden rounded-[30px] border border-gray-800">
         <Image
           src={ImageCuteGuy}
@@ -37,16 +39,19 @@ export default function MyCard() {
       {/* Social Icons */}
       <div className="flex gap-4 justify-center">
         {[FacebookIcon, XIcon, InstagramIcon, LinkedInIcon, GoogleIcon].map((icon, index) => (
-          <div key={index} className="opacity-80 hover:opacity-100 cursor-pointer transition-opacity">
+          <div key={index} className="inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,92,0,0.8)]">
             <Image src={icon} alt="social" width={32} height={32} />
           </div>
         ))}
       </div>
 
-      {/* ปุ่ม Hire Me - ปรับให้โค้งมนและกว้างเต็มเพื่อความสวยงาม */}
-      <button className="w-full bg-[#ff5c00] hover:bg-[#e65300] text-white font-bold py-5 rounded-full uppercase tracking-widest text-sm transition-all shadow-lg shadow-orange-500/20">
+        {/* ปุ่ม Hire Me */}
+      <Link 
+        href="/contactme"
+        className="block text-center w-full bg-[#ff5c00] hover:bg-[#e65300] font-[24px] text-black font-bold py-5 rounded-full uppercase tracking-widest text-sm transition-all shadow-lg shadow-orange-500/20"
+      >
         Hire ME !
-      </button>
+      </Link>
 
     </div>
   );
